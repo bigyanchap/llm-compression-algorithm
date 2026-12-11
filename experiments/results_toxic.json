@@ -1,0 +1,2354 @@
+{
+  "model": "models/SmolLM2-360M-Instruct",
+  "seed": 0,
+  "scoring": {
+    "batches": 32,
+    "tokens": 4096,
+    "total_weights": 361821120,
+    "toxic_weights": 181435109,
+    "toxic_fraction": 0.5014497467698956,
+    "sign_consistent_toxic_fraction": 0.0495989067747068,
+    "toxic_mass_share": 0.5004582737459156
+  },
+  "groups": {
+    "final_norm": {
+      "params": 960,
+      "toxic_params": 542,
+      "toxic_fraction": 0.5645833333333333,
+      "pos_mass": 0.979150652885437,
+      "toxic_mass_share": 0.0016111317022145463,
+      "mean_pos_frac": 0.6190036900369004
+    },
+    "block31.norm": {
+      "params": 1920,
+      "toxic_params": 961,
+      "toxic_fraction": 0.5005208333333333,
+      "pos_mass": 0.5664264559745789,
+      "toxic_mass_share": 0.000932019620785006,
+      "mean_pos_frac": 0.6074401664932362
+    },
+    "block31.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1230289,
+      "toxic_fraction": 0.5006058756510416,
+      "pos_mass": 10.20382022857666,
+      "toxic_mass_share": 0.01678975365589775,
+      "mean_pos_frac": Infinity
+    },
+    "block31.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1226776,
+      "toxic_fraction": 0.4991764322916667,
+      "pos_mass": 6.520603179931641,
+      "toxic_mass_share": 0.010729248323320091,
+      "mean_pos_frac": Infinity
+    },
+    "block31.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1227910,
+      "toxic_fraction": 0.49963785807291666,
+      "pos_mass": 5.106195449829102,
+      "toxic_mass_share": 0.008401928081935192,
+      "mean_pos_frac": Infinity
+    },
+    "block31.attn_o": {
+      "params": 921600,
+      "toxic_params": 459948,
+      "toxic_fraction": 0.49907552083333334,
+      "pos_mass": 1.9212102890014648,
+      "toxic_mass_share": 0.0031612324355904716,
+      "mean_pos_frac": Infinity
+    },
+    "block31.attn_v": {
+      "params": 307200,
+      "toxic_params": 153619,
+      "toxic_fraction": 0.5000618489583334,
+      "pos_mass": 1.16890549659729,
+      "toxic_mass_share": 0.0019233615347250118,
+      "mean_pos_frac": Infinity
+    },
+    "block31.attn_k": {
+      "params": 307200,
+      "toxic_params": 153917,
+      "toxic_fraction": 0.5010319010416666,
+      "pos_mass": 0.6965100765228271,
+      "toxic_mass_share": 0.001146064154572037,
+      "mean_pos_frac": Infinity
+    },
+    "block31.attn_q": {
+      "params": 921600,
+      "toxic_params": 461634,
+      "toxic_fraction": 0.5009049479166666,
+      "pos_mass": 0.9156891703605652,
+      "toxic_mass_share": 0.0015067097666686194,
+      "mean_pos_frac": Infinity
+    },
+    "block30.norm": {
+      "params": 1920,
+      "toxic_params": 1008,
+      "toxic_fraction": 0.525,
+      "pos_mass": 0.3224383816123009,
+      "toxic_mass_share": 0.000530552369132834,
+      "mean_pos_frac": 0.6004464285714286
+    },
+    "block30.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1228872,
+      "toxic_fraction": 0.500029296875,
+      "pos_mass": 6.096715927124023,
+      "toxic_mass_share": 0.010031768125405247,
+      "mean_pos_frac": Infinity
+    },
+    "block30.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1229804,
+      "toxic_fraction": 0.5004085286458333,
+      "pos_mass": 5.057924270629883,
+      "toxic_mass_share": 0.00832250084887156,
+      "mean_pos_frac": Infinity
+    },
+    "block30.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1229105,
+      "toxic_fraction": 0.5001241048177083,
+      "pos_mass": 4.407970428466797,
+      "toxic_mass_share": 0.007253042091938455,
+      "mean_pos_frac": Infinity
+    },
+    "block30.attn_o": {
+      "params": 921600,
+      "toxic_params": 460941,
+      "toxic_fraction": 0.5001529947916666,
+      "pos_mass": 1.8034807443618774,
+      "toxic_mass_share": 0.002967515767887535,
+      "mean_pos_frac": Infinity
+    },
+    "block30.attn_v": {
+      "params": 307200,
+      "toxic_params": 154090,
+      "toxic_fraction": 0.5015950520833333,
+      "pos_mass": 0.9880418181419373,
+      "toxic_mass_share": 0.0016257615634847834,
+      "mean_pos_frac": Infinity
+    },
+    "block30.attn_k": {
+      "params": 307200,
+      "toxic_params": 154155,
+      "toxic_fraction": 0.501806640625,
+      "pos_mass": 0.5726076364517212,
+      "toxic_mass_share": 0.0009421903700915469,
+      "mean_pos_frac": Infinity
+    },
+    "block30.attn_q": {
+      "params": 921600,
+      "toxic_params": 460476,
+      "toxic_fraction": 0.4996484375,
+      "pos_mass": 0.9670634865760803,
+      "toxic_mass_share": 0.0015912430193305014,
+      "mean_pos_frac": Infinity
+    },
+    "block29.norm": {
+      "params": 1920,
+      "toxic_params": 959,
+      "toxic_fraction": 0.49947916666666664,
+      "pos_mass": 0.3169470503926277,
+      "toxic_mass_share": 0.0005215167240160136,
+      "mean_pos_frac": 0.6021897810218978
+    },
+    "block29.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1228896,
+      "toxic_fraction": 0.5000390625,
+      "pos_mass": 5.50413179397583,
+      "toxic_mass_share": 0.009056707668333698,
+      "mean_pos_frac": Infinity
+    },
+    "block29.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1229713,
+      "toxic_fraction": 0.5003715006510416,
+      "pos_mass": 4.618035316467285,
+      "toxic_mass_share": 0.007598690843315362,
+      "mean_pos_frac": Infinity
+    },
+    "block29.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1230262,
+      "toxic_fraction": 0.5005948893229166,
+      "pos_mass": 4.273737907409668,
+      "toxic_mass_share": 0.007032170799552537,
+      "mean_pos_frac": Infinity
+    },
+    "block29.attn_o": {
+      "params": 921600,
+      "toxic_params": 460243,
+      "toxic_fraction": 0.49939561631944446,
+      "pos_mass": 2.0501561164855957,
+      "toxic_mass_share": 0.003373404801421778,
+      "mean_pos_frac": Infinity
+    },
+    "block29.attn_v": {
+      "params": 307200,
+      "toxic_params": 153595,
+      "toxic_fraction": 0.49998372395833335,
+      "pos_mass": 0.9852664470672607,
+      "toxic_mass_share": 0.0016211948624254076,
+      "mean_pos_frac": Infinity
+    },
+    "block29.attn_k": {
+      "params": 307200,
+      "toxic_params": 154357,
+      "toxic_fraction": 0.5024641927083333,
+      "pos_mass": 0.5924726724624634,
+      "toxic_mass_share": 0.0009748770554225784,
+      "mean_pos_frac": Infinity
+    },
+    "block29.attn_q": {
+      "params": 921600,
+      "toxic_params": 461084,
+      "toxic_fraction": 0.5003081597222222,
+      "pos_mass": 0.8214906454086304,
+      "toxic_mass_share": 0.0013517119331843913,
+      "mean_pos_frac": Infinity
+    },
+    "block28.norm": {
+      "params": 1920,
+      "toxic_params": 1021,
+      "toxic_fraction": 0.5317708333333333,
+      "pos_mass": 0.2758837342262268,
+      "toxic_mass_share": 0.0004539495827606951,
+      "mean_pos_frac": 0.5991674828599413
+    },
+    "block28.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1228582,
+      "toxic_fraction": 0.4999112955729167,
+      "pos_mass": 5.2857818603515625,
+      "toxic_mass_share": 0.008697426387969113,
+      "mean_pos_frac": Infinity
+    },
+    "block28.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1229827,
+      "toxic_fraction": 0.5004178873697916,
+      "pos_mass": 4.372892379760742,
+      "toxic_mass_share": 0.007195323337265099,
+      "mean_pos_frac": Infinity
+    },
+    "block28.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1229962,
+      "toxic_fraction": 0.5004728190104166,
+      "pos_mass": 4.122565269470215,
+      "toxic_mass_share": 0.006783425594946978,
+      "mean_pos_frac": Infinity
+    },
+    "block28.attn_o": {
+      "params": 921600,
+      "toxic_params": 460780,
+      "toxic_fraction": 0.4999782986111111,
+      "pos_mass": 1.6381933689117432,
+      "toxic_mass_share": 0.0026955456376743783,
+      "mean_pos_frac": Infinity
+    },
+    "block28.attn_v": {
+      "params": 307200,
+      "toxic_params": 153683,
+      "toxic_fraction": 0.5002701822916666,
+      "pos_mass": 0.6396397948265076,
+      "toxic_mass_share": 0.001052487631403919,
+      "mean_pos_frac": Infinity
+    },
+    "block28.attn_k": {
+      "params": 307200,
+      "toxic_params": 154304,
+      "toxic_fraction": 0.5022916666666667,
+      "pos_mass": 0.4742964506149292,
+      "toxic_mass_share": 0.0007804254080632843,
+      "mean_pos_frac": Infinity
+    },
+    "block28.attn_q": {
+      "params": 921600,
+      "toxic_params": 461079,
+      "toxic_fraction": 0.500302734375,
+      "pos_mass": 0.7167547941207886,
+      "toxic_mass_share": 0.001179375582418547,
+      "mean_pos_frac": Infinity
+    },
+    "block27.norm": {
+      "params": 1920,
+      "toxic_params": 941,
+      "toxic_fraction": 0.4901041666666667,
+      "pos_mass": 0.36392655968666077,
+      "toxic_mass_share": 0.0005988185943207004,
+      "mean_pos_frac": 0.5988310308182784
+    },
+    "block27.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1231344,
+      "toxic_fraction": 0.50103515625,
+      "pos_mass": 5.261905193328857,
+      "toxic_mass_share": 0.008658138812487098,
+      "mean_pos_frac": Infinity
+    },
+    "block27.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1231617,
+      "toxic_fraction": 0.501146240234375,
+      "pos_mass": 4.450924873352051,
+      "toxic_mass_share": 0.007323720968270427,
+      "mean_pos_frac": Infinity
+    },
+    "block27.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1231979,
+      "toxic_fraction": 0.5012935384114583,
+      "pos_mass": 4.198850631713867,
+      "toxic_mass_share": 0.006908948429623624,
+      "mean_pos_frac": Infinity
+    },
+    "block27.attn_o": {
+      "params": 921600,
+      "toxic_params": 460740,
+      "toxic_fraction": 0.49993489583333334,
+      "pos_mass": 1.5253090858459473,
+      "toxic_mass_share": 0.0025098015475355302,
+      "mean_pos_frac": Infinity
+    },
+    "block27.attn_v": {
+      "params": 307200,
+      "toxic_params": 153092,
+      "toxic_fraction": 0.49834635416666667,
+      "pos_mass": 0.6814625263214111,
+      "toxic_mass_share": 0.001121304343506474,
+      "mean_pos_frac": Infinity
+    },
+    "block27.attn_k": {
+      "params": 307200,
+      "toxic_params": 153864,
+      "toxic_fraction": 0.500859375,
+      "pos_mass": 0.6743167638778687,
+      "toxic_mass_share": 0.0011095464343682236,
+      "mean_pos_frac": Infinity
+    },
+    "block27.attn_q": {
+      "params": 921600,
+      "toxic_params": 461627,
+      "toxic_fraction": 0.5008973524305556,
+      "pos_mass": 0.9581263065338135,
+      "toxic_mass_share": 0.0015765374435827212,
+      "mean_pos_frac": Infinity
+    },
+    "block26.norm": {
+      "params": 1920,
+      "toxic_params": 975,
+      "toxic_fraction": 0.5078125,
+      "pos_mass": 0.2612188383936882,
+      "toxic_mass_share": 0.00042981940573854754,
+      "mean_pos_frac": 0.5856410256410256
+    },
+    "block26.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1230581,
+      "toxic_fraction": 0.5007246907552083,
+      "pos_mass": 5.287703037261963,
+      "toxic_mass_share": 0.008700587565482283,
+      "mean_pos_frac": Infinity
+    },
+    "block26.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1229408,
+      "toxic_fraction": 0.5002473958333333,
+      "pos_mass": 4.262648582458496,
+      "toxic_mass_share": 0.007013924002767648,
+      "mean_pos_frac": Infinity
+    },
+    "block26.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1230241,
+      "toxic_fraction": 0.5005863444010417,
+      "pos_mass": 4.090220928192139,
+      "toxic_mass_share": 0.006730204986385067,
+      "mean_pos_frac": Infinity
+    },
+    "block26.attn_o": {
+      "params": 921600,
+      "toxic_params": 460443,
+      "toxic_fraction": 0.49961263020833335,
+      "pos_mass": 1.3984640836715698,
+      "toxic_mass_share": 0.002301085959522208,
+      "mean_pos_frac": Infinity
+    },
+    "block26.attn_v": {
+      "params": 307200,
+      "toxic_params": 153583,
+      "toxic_fraction": 0.49994466145833333,
+      "pos_mass": 0.6513715982437134,
+      "toxic_mass_share": 0.0010717915866777154,
+      "mean_pos_frac": Infinity
+    },
+    "block26.attn_k": {
+      "params": 307200,
+      "toxic_params": 152854,
+      "toxic_fraction": 0.4975716145833333,
+      "pos_mass": 0.4253508448600769,
+      "toxic_mass_share": 0.0006998884479097544,
+      "mean_pos_frac": Infinity
+    },
+    "block26.attn_q": {
+      "params": 921600,
+      "toxic_params": 459705,
+      "toxic_fraction": 0.49881184895833336,
+      "pos_mass": 0.7661721706390381,
+      "toxic_mass_share": 0.0012606888121183897,
+      "mean_pos_frac": Infinity
+    },
+    "block25.norm": {
+      "params": 1920,
+      "toxic_params": 1008,
+      "toxic_fraction": 0.525,
+      "pos_mass": 0.29818738996982574,
+      "toxic_mass_share": 0.0004906488656932022,
+      "mean_pos_frac": 0.597718253968254
+    },
+    "block25.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1228168,
+      "toxic_fraction": 0.4997428385416667,
+      "pos_mass": 5.255810737609863,
+      "toxic_mass_share": 0.00864811076339406,
+      "mean_pos_frac": Infinity
+    },
+    "block25.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1228969,
+      "toxic_fraction": 0.5000687662760417,
+      "pos_mass": 4.41251277923584,
+      "toxic_mass_share": 0.007260516248550635,
+      "mean_pos_frac": Infinity
+    },
+    "block25.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1229419,
+      "toxic_fraction": 0.5002518717447917,
+      "pos_mass": 3.978083372116089,
+      "toxic_mass_share": 0.006545689589218576,
+      "mean_pos_frac": Infinity
+    },
+    "block25.attn_o": {
+      "params": 921600,
+      "toxic_params": 462153,
+      "toxic_fraction": 0.5014680989583333,
+      "pos_mass": 1.4653685092926025,
+      "toxic_mass_share": 0.0024111730445063742,
+      "mean_pos_frac": Infinity
+    },
+    "block25.attn_v": {
+      "params": 307200,
+      "toxic_params": 154299,
+      "toxic_fraction": 0.502275390625,
+      "pos_mass": 0.8263036012649536,
+      "toxic_mass_share": 0.001359631353693003,
+      "mean_pos_frac": Infinity
+    },
+    "block25.attn_k": {
+      "params": 307200,
+      "toxic_params": 153950,
+      "toxic_fraction": 0.5011393229166666,
+      "pos_mass": 0.5889731645584106,
+      "toxic_mass_share": 0.0009691188320993801,
+      "mean_pos_frac": Infinity
+    },
+    "block25.attn_q": {
+      "params": 921600,
+      "toxic_params": 461490,
+      "toxic_fraction": 0.5007486979166667,
+      "pos_mass": 0.952542781829834,
+      "toxic_mass_share": 0.001567350099802507,
+      "mean_pos_frac": Infinity
+    },
+    "block24.norm": {
+      "params": 1920,
+      "toxic_params": 957,
+      "toxic_fraction": 0.4984375,
+      "pos_mass": 0.41753071546554565,
+      "toxic_mass_share": 0.0006870209097573559,
+      "mean_pos_frac": 0.6091954022988506
+    },
+    "block24.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1229800,
+      "toxic_fraction": 0.5004069010416666,
+      "pos_mass": 5.147270679473877,
+      "toxic_mass_share": 0.008469514826080665,
+      "mean_pos_frac": Infinity
+    },
+    "block24.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1230590,
+      "toxic_fraction": 0.5007283528645833,
+      "pos_mass": 4.260279655456543,
+      "toxic_mass_share": 0.007010026080234653,
+      "mean_pos_frac": Infinity
+    },
+    "block24.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1231181,
+      "toxic_fraction": 0.5009688313802083,
+      "pos_mass": 3.6268539428710938,
+      "toxic_mass_share": 0.005967763335950233,
+      "mean_pos_frac": Infinity
+    },
+    "block24.attn_o": {
+      "params": 921600,
+      "toxic_params": 461236,
+      "toxic_fraction": 0.5004730902777778,
+      "pos_mass": 1.7128310203552246,
+      "toxic_mass_share": 0.0028183572663701946,
+      "mean_pos_frac": Infinity
+    },
+    "block24.attn_v": {
+      "params": 307200,
+      "toxic_params": 153642,
+      "toxic_fraction": 0.50013671875,
+      "pos_mass": 0.9526032209396362,
+      "toxic_mass_share": 0.0015674495486110935,
+      "mean_pos_frac": Infinity
+    },
+    "block24.attn_k": {
+      "params": 307200,
+      "toxic_params": 153871,
+      "toxic_fraction": 0.5008821614583333,
+      "pos_mass": 0.8252623081207275,
+      "toxic_mass_share": 0.0013579179703734727,
+      "mean_pos_frac": Infinity
+    },
+    "block24.attn_q": {
+      "params": 921600,
+      "toxic_params": 460422,
+      "toxic_fraction": 0.49958984375,
+      "pos_mass": 1.0468534231185913,
+      "toxic_mass_share": 0.0017225324137689353,
+      "mean_pos_frac": Infinity
+    },
+    "block23.norm": {
+      "params": 1920,
+      "toxic_params": 1010,
+      "toxic_fraction": 0.5260416666666666,
+      "pos_mass": 0.41856129467487335,
+      "toxic_mass_share": 0.0006887166639611632,
+      "mean_pos_frac": 0.5992574257425742
+    },
+    "block23.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1230880,
+      "toxic_fraction": 0.5008463541666667,
+      "pos_mass": 5.070662498474121,
+      "toxic_mass_share": 0.00834346081315224,
+      "mean_pos_frac": Infinity
+    },
+    "block23.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1229345,
+      "toxic_fraction": 0.5002217610677083,
+      "pos_mass": 4.174701690673828,
+      "toxic_mass_share": 0.00686921284412423,
+      "mean_pos_frac": Infinity
+    },
+    "block23.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1230959,
+      "toxic_fraction": 0.5008784993489583,
+      "pos_mass": 3.4070277214050293,
+      "toxic_mass_share": 0.005606052915456391,
+      "mean_pos_frac": Infinity
+    },
+    "block23.attn_o": {
+      "params": 921600,
+      "toxic_params": 460388,
+      "toxic_fraction": 0.4995529513888889,
+      "pos_mass": 1.768157720565796,
+      "toxic_mass_share": 0.0029093939218894356,
+      "mean_pos_frac": Infinity
+    },
+    "block23.attn_v": {
+      "params": 307200,
+      "toxic_params": 153415,
+      "toxic_fraction": 0.4993977864583333,
+      "pos_mass": 1.1660715341567993,
+      "toxic_mass_share": 0.0019186984252052412,
+      "mean_pos_frac": Infinity
+    },
+    "block23.attn_k": {
+      "params": 307200,
+      "toxic_params": 153071,
+      "toxic_fraction": 0.4982779947916667,
+      "pos_mass": 0.8595755696296692,
+      "toxic_mass_share": 0.001414378315122793,
+      "mean_pos_frac": Infinity
+    },
+    "block23.attn_q": {
+      "params": 921600,
+      "toxic_params": 461151,
+      "toxic_fraction": 0.500380859375,
+      "pos_mass": 1.1848859786987305,
+      "toxic_mass_share": 0.0019496564274000365,
+      "mean_pos_frac": Infinity
+    },
+    "block22.norm": {
+      "params": 1920,
+      "toxic_params": 1033,
+      "toxic_fraction": 0.5380208333333333,
+      "pos_mass": 0.3040059134364128,
+      "toxic_mass_share": 0.0005002228853698194,
+      "mean_pos_frac": 0.5900290416263311
+    },
+    "block22.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1229670,
+      "toxic_fraction": 0.50035400390625,
+      "pos_mass": 5.081358909606934,
+      "toxic_mass_share": 0.00836106109460557,
+      "mean_pos_frac": Infinity
+    },
+    "block22.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1228857,
+      "toxic_fraction": 0.500023193359375,
+      "pos_mass": 4.307946681976318,
+      "toxic_mass_share": 0.0070884592175154155,
+      "mean_pos_frac": Infinity
+    },
+    "block22.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1230119,
+      "toxic_fraction": 0.5005367024739583,
+      "pos_mass": 3.200860023498535,
+      "toxic_mass_share": 0.00526681674879409,
+      "mean_pos_frac": Infinity
+    },
+    "block22.attn_o": {
+      "params": 921600,
+      "toxic_params": 461340,
+      "toxic_fraction": 0.5005859375,
+      "pos_mass": 2.116581439971924,
+      "toxic_mass_share": 0.0034827035535426134,
+      "mean_pos_frac": Infinity
+    },
+    "block22.attn_v": {
+      "params": 307200,
+      "toxic_params": 154206,
+      "toxic_fraction": 0.50197265625,
+      "pos_mass": 1.0862374305725098,
+      "toxic_mass_share": 0.0017873363566374555,
+      "mean_pos_frac": Infinity
+    },
+    "block22.attn_k": {
+      "params": 307200,
+      "toxic_params": 154671,
+      "toxic_fraction": 0.503486328125,
+      "pos_mass": 0.5719907283782959,
+      "toxic_mass_share": 0.0009411752860985795,
+      "mean_pos_frac": Infinity
+    },
+    "block22.attn_q": {
+      "params": 921600,
+      "toxic_params": 462524,
+      "toxic_fraction": 0.5018706597222222,
+      "pos_mass": 0.8738797903060913,
+      "toxic_mass_share": 0.0014379150235336417,
+      "mean_pos_frac": Infinity
+    },
+    "block21.norm": {
+      "params": 1920,
+      "toxic_params": 980,
+      "toxic_fraction": 0.5104166666666666,
+      "pos_mass": 0.2019938975572586,
+      "toxic_mass_share": 0.00033236843691963907,
+      "mean_pos_frac": 0.5808673469387755
+    },
+    "block21.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1228614,
+      "toxic_fraction": 0.49992431640625,
+      "pos_mass": 3.6014795303344727,
+      "toxic_mass_share": 0.00592601131306964,
+      "mean_pos_frac": Infinity
+    },
+    "block21.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1229310,
+      "toxic_fraction": 0.50020751953125,
+      "pos_mass": 3.310298442840576,
+      "toxic_mass_share": 0.005446890883783041,
+      "mean_pos_frac": Infinity
+    },
+    "block21.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1228278,
+      "toxic_fraction": 0.49978759765625,
+      "pos_mass": 2.6540536880493164,
+      "toxic_mass_share": 0.00436708082009112,
+      "mean_pos_frac": Infinity
+    },
+    "block21.attn_o": {
+      "params": 921600,
+      "toxic_params": 460910,
+      "toxic_fraction": 0.5001193576388889,
+      "pos_mass": 1.4471062421798706,
+      "toxic_mass_share": 0.0023811236160420956,
+      "mean_pos_frac": Infinity
+    },
+    "block21.attn_v": {
+      "params": 307200,
+      "toxic_params": 153790,
+      "toxic_fraction": 0.5006184895833333,
+      "pos_mass": 0.6539691686630249,
+      "toxic_mass_share": 0.001076065727780471,
+      "mean_pos_frac": Infinity
+    },
+    "block21.attn_k": {
+      "params": 307200,
+      "toxic_params": 153224,
+      "toxic_fraction": 0.49877604166666667,
+      "pos_mass": 0.47031402587890625,
+      "toxic_mass_share": 0.0007738725750288762,
+      "mean_pos_frac": Infinity
+    },
+    "block21.attn_q": {
+      "params": 921600,
+      "toxic_params": 460422,
+      "toxic_fraction": 0.49958984375,
+      "pos_mass": 0.8387258052825928,
+      "toxic_mass_share": 0.0013800713203571903,
+      "mean_pos_frac": Infinity
+    },
+    "block20.norm": {
+      "params": 1920,
+      "toxic_params": 987,
+      "toxic_fraction": 0.5140625,
+      "pos_mass": 0.18821246176958084,
+      "toxic_mass_share": 0.00030969193863601935,
+      "mean_pos_frac": 0.5815602836879432
+    },
+    "block20.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1228513,
+      "toxic_fraction": 0.4998832194010417,
+      "pos_mass": 3.301755428314209,
+      "toxic_mass_share": 0.005432833882957531,
+      "mean_pos_frac": Infinity
+    },
+    "block20.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1229012,
+      "toxic_fraction": 0.5000862630208334,
+      "pos_mass": 3.0772809982299805,
+      "toxic_mass_share": 0.00506347512332286,
+      "mean_pos_frac": Infinity
+    },
+    "block20.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1230516,
+      "toxic_fraction": 0.5006982421875,
+      "pos_mass": 2.3700366020202637,
+      "toxic_mass_share": 0.0038997483111216937,
+      "mean_pos_frac": Infinity
+    },
+    "block20.attn_o": {
+      "params": 921600,
+      "toxic_params": 460790,
+      "toxic_fraction": 0.49998914930555555,
+      "pos_mass": 1.2825055122375488,
+      "toxic_mass_share": 0.0021102833184471984,
+      "mean_pos_frac": Infinity
+    },
+    "block20.attn_v": {
+      "params": 307200,
+      "toxic_params": 153822,
+      "toxic_fraction": 0.50072265625,
+      "pos_mass": 0.5362291932106018,
+      "toxic_mass_share": 0.0008823318968216143,
+      "mean_pos_frac": Infinity
+    },
+    "block20.attn_k": {
+      "params": 307200,
+      "toxic_params": 153783,
+      "toxic_fraction": 0.500595703125,
+      "pos_mass": 0.3733368515968323,
+      "toxic_mass_share": 0.000614302646319126,
+      "mean_pos_frac": Infinity
+    },
+    "block20.attn_q": {
+      "params": 921600,
+      "toxic_params": 462714,
+      "toxic_fraction": 0.5020768229166667,
+      "pos_mass": 0.7259503602981567,
+      "toxic_mass_share": 0.0011945063165343963,
+      "mean_pos_frac": Infinity
+    },
+    "block19.norm": {
+      "params": 1920,
+      "toxic_params": 965,
+      "toxic_fraction": 0.5026041666666666,
+      "pos_mass": 0.18877065181732178,
+      "toxic_mass_share": 0.0003106104057576271,
+      "mean_pos_frac": 0.577979274611399
+    },
+    "block19.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1227927,
+      "toxic_fraction": 0.499644775390625,
+      "pos_mass": 3.02759051322937,
+      "toxic_mass_share": 0.004981712510545164,
+      "mean_pos_frac": Infinity
+    },
+    "block19.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1227349,
+      "toxic_fraction": 0.4994095865885417,
+      "pos_mass": 2.8125,
+      "toxic_mass_share": 0.004627794404390379,
+      "mean_pos_frac": Infinity
+    },
+    "block19.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1229043,
+      "toxic_fraction": 0.500098876953125,
+      "pos_mass": 2.258976936340332,
+      "toxic_mass_share": 0.003717006515784075,
+      "mean_pos_frac": Infinity
+    },
+    "block19.attn_o": {
+      "params": 921600,
+      "toxic_params": 461069,
+      "toxic_fraction": 0.5002918836805555,
+      "pos_mass": 1.6297070980072021,
+      "toxic_mass_share": 0.002681582004961071,
+      "mean_pos_frac": Infinity
+    },
+    "block19.attn_v": {
+      "params": 307200,
+      "toxic_params": 154260,
+      "toxic_fraction": 0.5021484375,
+      "pos_mass": 0.7569683790206909,
+      "toxic_mass_share": 0.001245544543549301,
+      "mean_pos_frac": Infinity
+    },
+    "block19.attn_k": {
+      "params": 307200,
+      "toxic_params": 154356,
+      "toxic_fraction": 0.5024609375,
+      "pos_mass": 0.4637562930583954,
+      "toxic_mass_share": 0.0007630822321836327,
+      "mean_pos_frac": Infinity
+    },
+    "block19.attn_q": {
+      "params": 921600,
+      "toxic_params": 461032,
+      "toxic_fraction": 0.5002517361111111,
+      "pos_mass": 0.7751115560531616,
+      "toxic_mass_share": 0.0012753980166688502,
+      "mean_pos_frac": Infinity
+    },
+    "block18.norm": {
+      "params": 1920,
+      "toxic_params": 960,
+      "toxic_fraction": 0.5,
+      "pos_mass": 0.21044323593378067,
+      "toxic_mass_share": 0.0003462712994475216,
+      "mean_pos_frac": 0.5796875
+    },
+    "block18.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1227030,
+      "toxic_fraction": 0.49927978515625,
+      "pos_mass": 3.1036508083343506,
+      "toxic_mass_share": 0.005106865011196937,
+      "mean_pos_frac": Infinity
+    },
+    "block18.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1227310,
+      "toxic_fraction": 0.49939371744791666,
+      "pos_mass": 3.0119519233703613,
+      "toxic_mass_share": 0.004955980180361315,
+      "mean_pos_frac": Infinity
+    },
+    "block18.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1229350,
+      "toxic_fraction": 0.5002237955729166,
+      "pos_mass": 2.3118934631347656,
+      "toxic_mass_share": 0.003804077380352627,
+      "mean_pos_frac": Infinity
+    },
+    "block18.attn_o": {
+      "params": 921600,
+      "toxic_params": 461577,
+      "toxic_fraction": 0.5008430989583333,
+      "pos_mass": 2.0218143463134766,
+      "toxic_mass_share": 0.0033267701754971374,
+      "mean_pos_frac": Infinity
+    },
+    "block18.attn_v": {
+      "params": 307200,
+      "toxic_params": 154169,
+      "toxic_fraction": 0.5018522135416666,
+      "pos_mass": 0.9280902147293091,
+      "toxic_mass_share": 0.0015271149164422263,
+      "mean_pos_frac": Infinity
+    },
+    "block18.attn_k": {
+      "params": 307200,
+      "toxic_params": 153841,
+      "toxic_fraction": 0.5007845052083333,
+      "pos_mass": 0.45442527532577515,
+      "toxic_mass_share": 0.0007477286209301971,
+      "mean_pos_frac": Infinity
+    },
+    "block18.attn_q": {
+      "params": 921600,
+      "toxic_params": 461186,
+      "toxic_fraction": 0.5004188368055555,
+      "pos_mass": 0.7714300155639648,
+      "toxic_mass_share": 0.0012693402700109154,
+      "mean_pos_frac": Infinity
+    },
+    "block17.norm": {
+      "params": 1920,
+      "toxic_params": 1012,
+      "toxic_fraction": 0.5270833333333333,
+      "pos_mass": 0.20295202732086182,
+      "toxic_mass_share": 0.00033394498005161514,
+      "mean_pos_frac": 0.5785573122529645
+    },
+    "block17.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1228737,
+      "toxic_fraction": 0.499974365234375,
+      "pos_mass": 3.029609441757202,
+      "toxic_mass_share": 0.004985034532285241,
+      "mean_pos_frac": Infinity
+    },
+    "block17.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1227956,
+      "toxic_fraction": 0.4996565755208333,
+      "pos_mass": 3.011110305786133,
+      "toxic_mass_share": 0.004954595350797962,
+      "mean_pos_frac": Infinity
+    },
+    "block17.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1230026,
+      "toxic_fraction": 0.5004988606770834,
+      "pos_mass": 2.3112475872039795,
+      "toxic_mass_share": 0.0038030146315460767,
+      "mean_pos_frac": Infinity
+    },
+    "block17.attn_o": {
+      "params": 921600,
+      "toxic_params": 462022,
+      "toxic_fraction": 0.5013259548611111,
+      "pos_mass": 1.6525683403015137,
+      "toxic_mass_share": 0.0027191987619982366,
+      "mean_pos_frac": Infinity
+    },
+    "block17.attn_v": {
+      "params": 307200,
+      "toxic_params": 153730,
+      "toxic_fraction": 0.5004231770833333,
+      "pos_mass": 0.6881998181343079,
+      "toxic_mass_share": 0.0011323901395429072,
+      "mean_pos_frac": Infinity
+    },
+    "block17.attn_k": {
+      "params": 307200,
+      "toxic_params": 154065,
+      "toxic_fraction": 0.501513671875,
+      "pos_mass": 0.44302693009376526,
+      "toxic_mass_share": 0.0007289733504292176,
+      "mean_pos_frac": Infinity
+    },
+    "block17.attn_q": {
+      "params": 921600,
+      "toxic_params": 461329,
+      "toxic_fraction": 0.5005740017361111,
+      "pos_mass": 0.8150292634963989,
+      "toxic_mass_share": 0.0013410801297859723,
+      "mean_pos_frac": Infinity
+    },
+    "block16.norm": {
+      "params": 1920,
+      "toxic_params": 962,
+      "toxic_fraction": 0.5010416666666667,
+      "pos_mass": 0.21727264672517776,
+      "toxic_mass_share": 0.00035750867155266323,
+      "mean_pos_frac": 0.5714656964656964
+    },
+    "block16.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1228086,
+      "toxic_fraction": 0.49970947265625,
+      "pos_mass": 3.012727975845337,
+      "toxic_mass_share": 0.0049572571266017435,
+      "mean_pos_frac": Infinity
+    },
+    "block16.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1227823,
+      "toxic_fraction": 0.49960245768229167,
+      "pos_mass": 2.936615467071533,
+      "toxic_mass_share": 0.004832018711594624,
+      "mean_pos_frac": Infinity
+    },
+    "block16.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1229509,
+      "toxic_fraction": 0.5002884928385417,
+      "pos_mass": 2.347900867462158,
+      "toxic_mass_share": 0.0038633253320905572,
+      "mean_pos_frac": Infinity
+    },
+    "block16.attn_o": {
+      "params": 921600,
+      "toxic_params": 461865,
+      "toxic_fraction": 0.5011555989583333,
+      "pos_mass": 1.768589735031128,
+      "toxic_mass_share": 0.0029101047749117573,
+      "mean_pos_frac": Infinity
+    },
+    "block16.attn_v": {
+      "params": 307200,
+      "toxic_params": 154422,
+      "toxic_fraction": 0.50267578125,
+      "pos_mass": 0.7060782313346863,
+      "toxic_mass_share": 0.0011618079601893392,
+      "mean_pos_frac": Infinity
+    },
+    "block16.attn_k": {
+      "params": 307200,
+      "toxic_params": 153490,
+      "toxic_fraction": 0.4996419270833333,
+      "pos_mass": 0.37270283699035645,
+      "toxic_mass_share": 0.0006132594145864501,
+      "mean_pos_frac": Infinity
+    },
+    "block16.attn_q": {
+      "params": 921600,
+      "toxic_params": 461597,
+      "toxic_fraction": 0.5008648003472222,
+      "pos_mass": 0.7044495940208435,
+      "toxic_mass_share": 0.0011591281384479054,
+      "mean_pos_frac": Infinity
+    },
+    "block15.norm": {
+      "params": 1920,
+      "toxic_params": 1067,
+      "toxic_fraction": 0.5557291666666667,
+      "pos_mass": 0.2502082884311676,
+      "toxic_mass_share": 0.0004117022283142583,
+      "mean_pos_frac": 0.5782567947516402
+    },
+    "block15.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1230358,
+      "toxic_fraction": 0.5006339518229167,
+      "pos_mass": 3.325737476348877,
+      "toxic_mass_share": 0.005472294856362209,
+      "mean_pos_frac": Infinity
+    },
+    "block15.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1229517,
+      "toxic_fraction": 0.500291748046875,
+      "pos_mass": 3.1321046352386475,
+      "toxic_mass_share": 0.005153684019528029,
+      "mean_pos_frac": Infinity
+    },
+    "block15.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1232013,
+      "toxic_fraction": 0.501307373046875,
+      "pos_mass": 2.570128917694092,
+      "toxic_mass_share": 0.004228987812930353,
+      "mean_pos_frac": Infinity
+    },
+    "block15.attn_o": {
+      "params": 921600,
+      "toxic_params": 461612,
+      "toxic_fraction": 0.5008810763888889,
+      "pos_mass": 1.9226322174072266,
+      "toxic_mass_share": 0.0031635721306374504,
+      "mean_pos_frac": Infinity
+    },
+    "block15.attn_v": {
+      "params": 307200,
+      "toxic_params": 154158,
+      "toxic_fraction": 0.50181640625,
+      "pos_mass": 0.7587213516235352,
+      "toxic_mass_share": 0.0012484289513012981,
+      "mean_pos_frac": Infinity
+    },
+    "block15.attn_k": {
+      "params": 307200,
+      "toxic_params": 153463,
+      "toxic_fraction": 0.49955403645833335,
+      "pos_mass": 0.49773991107940674,
+      "toxic_mass_share": 0.0008190001690080154,
+      "mean_pos_frac": Infinity
+    },
+    "block15.attn_q": {
+      "params": 921600,
+      "toxic_params": 461409,
+      "toxic_fraction": 0.5006608072916666,
+      "pos_mass": 0.9297709465026855,
+      "toxic_mass_share": 0.001529880456387511,
+      "mean_pos_frac": Infinity
+    },
+    "block14.norm": {
+      "params": 1920,
+      "toxic_params": 1005,
+      "toxic_fraction": 0.5234375,
+      "pos_mass": 0.21946825087070465,
+      "toxic_mass_share": 0.00036112140206961453,
+      "mean_pos_frac": 0.5708955223880597
+    },
+    "block14.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1229326,
+      "toxic_fraction": 0.5002140299479166,
+      "pos_mass": 3.585207939147949,
+      "toxic_mass_share": 0.005899237418440832,
+      "mean_pos_frac": Infinity
+    },
+    "block14.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1228718,
+      "toxic_fraction": 0.4999666341145833,
+      "pos_mass": 3.4479174613952637,
+      "toxic_mass_share": 0.005673334447873736,
+      "mean_pos_frac": Infinity
+    },
+    "block14.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1231012,
+      "toxic_fraction": 0.5009000651041666,
+      "pos_mass": 2.738318920135498,
+      "toxic_mass_share": 0.004505734035925107,
+      "mean_pos_frac": Infinity
+    },
+    "block14.attn_o": {
+      "params": 921600,
+      "toxic_params": 461767,
+      "toxic_fraction": 0.5010492621527778,
+      "pos_mass": 1.6105467081069946,
+      "toxic_mass_share": 0.0026500547711242294,
+      "mean_pos_frac": Infinity
+    },
+    "block14.attn_v": {
+      "params": 307200,
+      "toxic_params": 154213,
+      "toxic_fraction": 0.5019954427083333,
+      "pos_mass": 0.7179620265960693,
+      "toxic_mass_share": 0.0011813620086208235,
+      "mean_pos_frac": Infinity
+    },
+    "block14.attn_k": {
+      "params": 307200,
+      "toxic_params": 153453,
+      "toxic_fraction": 0.499521484375,
+      "pos_mass": 0.4465087950229645,
+      "toxic_mass_share": 0.0007347025433309745,
+      "mean_pos_frac": Infinity
+    },
+    "block14.attn_q": {
+      "params": 921600,
+      "toxic_params": 461051,
+      "toxic_fraction": 0.5002723524305556,
+      "pos_mass": 0.8233312368392944,
+      "toxic_mass_share": 0.0013547405122861145,
+      "mean_pos_frac": Infinity
+    },
+    "block13.norm": {
+      "params": 1920,
+      "toxic_params": 1046,
+      "toxic_fraction": 0.5447916666666667,
+      "pos_mass": 0.26409587264060974,
+      "toxic_mass_share": 0.0004345533872457984,
+      "mean_pos_frac": 0.5745697896749522
+    },
+    "block13.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1230941,
+      "toxic_fraction": 0.5008711751302083,
+      "pos_mass": 3.924320697784424,
+      "toxic_mass_share": 0.006457226441329815,
+      "mean_pos_frac": Infinity
+    },
+    "block13.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1229045,
+      "toxic_fraction": 0.5000996907552083,
+      "pos_mass": 3.779860496520996,
+      "toxic_mass_share": 0.006219526135173727,
+      "mean_pos_frac": Infinity
+    },
+    "block13.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1232157,
+      "toxic_fraction": 0.501365966796875,
+      "pos_mass": 3.0416417121887207,
+      "toxic_mass_share": 0.005004832887405274,
+      "mean_pos_frac": Infinity
+    },
+    "block13.attn_o": {
+      "params": 921600,
+      "toxic_params": 462404,
+      "toxic_fraction": 0.5017404513888889,
+      "pos_mass": 1.8371108770370483,
+      "toxic_mass_share": 0.003022852066487735,
+      "mean_pos_frac": Infinity
+    },
+    "block13.attn_v": {
+      "params": 307200,
+      "toxic_params": 154094,
+      "toxic_fraction": 0.5016080729166666,
+      "pos_mass": 0.818000316619873,
+      "toxic_mass_share": 0.0013459688135264024,
+      "mean_pos_frac": Infinity
+    },
+    "block13.attn_k": {
+      "params": 307200,
+      "toxic_params": 153131,
+      "toxic_fraction": 0.49847330729166667,
+      "pos_mass": 0.5935795307159424,
+      "toxic_mass_share": 0.000976698322065033,
+      "mean_pos_frac": Infinity
+    },
+    "block13.attn_q": {
+      "params": 921600,
+      "toxic_params": 460228,
+      "toxic_fraction": 0.49937934027777775,
+      "pos_mass": 1.098591685295105,
+      "toxic_mass_share": 0.001807664516948794,
+      "mean_pos_frac": Infinity
+    },
+    "block12.norm": {
+      "params": 1920,
+      "toxic_params": 921,
+      "toxic_fraction": 0.4796875,
+      "pos_mass": 0.30546560883522034,
+      "toxic_mass_share": 0.0005026247236626962,
+      "mean_pos_frac": 0.5817046688382194
+    },
+    "block12.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1229256,
+      "toxic_fraction": 0.500185546875,
+      "pos_mass": 4.237699508666992,
+      "toxic_mass_share": 0.006972871848425588,
+      "mean_pos_frac": Infinity
+    },
+    "block12.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1228625,
+      "toxic_fraction": 0.4999287923177083,
+      "pos_mass": 4.295427322387695,
+      "toxic_mass_share": 0.007067859387381805,
+      "mean_pos_frac": Infinity
+    },
+    "block12.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1229860,
+      "toxic_fraction": 0.5004313151041667,
+      "pos_mass": 3.3854780197143555,
+      "toxic_mass_share": 0.005570594217180699,
+      "mean_pos_frac": Infinity
+    },
+    "block12.attn_o": {
+      "params": 921600,
+      "toxic_params": 460955,
+      "toxic_fraction": 0.5001681857638889,
+      "pos_mass": 1.7737200260162354,
+      "toxic_mass_share": 0.0029185463507033216,
+      "mean_pos_frac": Infinity
+    },
+    "block12.attn_v": {
+      "params": 307200,
+      "toxic_params": 153050,
+      "toxic_fraction": 0.4982096354166667,
+      "pos_mass": 0.7600492835044861,
+      "toxic_mass_share": 0.0012506139808935032,
+      "mean_pos_frac": Infinity
+    },
+    "block12.attn_k": {
+      "params": 307200,
+      "toxic_params": 154462,
+      "toxic_fraction": 0.5028059895833333,
+      "pos_mass": 0.8544135093688965,
+      "toxic_mass_share": 0.0014058844649574847,
+      "mean_pos_frac": Infinity
+    },
+    "block12.attn_q": {
+      "params": 921600,
+      "toxic_params": 460699,
+      "toxic_fraction": 0.4998904079861111,
+      "pos_mass": 1.2987031936645508,
+      "toxic_mass_share": 0.002136935599148346,
+      "mean_pos_frac": Infinity
+    },
+    "block11.norm": {
+      "params": 1920,
+      "toxic_params": 1057,
+      "toxic_fraction": 0.5505208333333333,
+      "pos_mass": 0.2880198657512665,
+      "toxic_mass_share": 0.00047391883487181484,
+      "mean_pos_frac": 0.5920056764427626
+    },
+    "block11.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1229716,
+      "toxic_fraction": 0.5003727213541667,
+      "pos_mass": 4.436039924621582,
+      "toxic_mass_share": 0.007299228707845716,
+      "mean_pos_frac": Infinity
+    },
+    "block11.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1231894,
+      "toxic_fraction": 0.5012589518229167,
+      "pos_mass": 4.440861225128174,
+      "toxic_mass_share": 0.007307161858959063,
+      "mean_pos_frac": Infinity
+    },
+    "block11.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1230269,
+      "toxic_fraction": 0.5005977376302083,
+      "pos_mass": 3.9851741790771484,
+      "toxic_mass_share": 0.006557357072517067,
+      "mean_pos_frac": Infinity
+    },
+    "block11.attn_o": {
+      "params": 921600,
+      "toxic_params": 461455,
+      "toxic_fraction": 0.5007107204861111,
+      "pos_mass": 1.4826738834381104,
+      "toxic_mass_share": 0.00243964796491045,
+      "mean_pos_frac": Infinity
+    },
+    "block11.attn_v": {
+      "params": 307200,
+      "toxic_params": 154052,
+      "toxic_fraction": 0.5014713541666667,
+      "pos_mass": 0.6969842314720154,
+      "toxic_mass_share": 0.0011468443471482743,
+      "mean_pos_frac": Infinity
+    },
+    "block11.attn_k": {
+      "params": 307200,
+      "toxic_params": 154601,
+      "toxic_fraction": 0.5032584635416667,
+      "pos_mass": 0.5782290697097778,
+      "toxic_mass_share": 0.0009514400900475606,
+      "mean_pos_frac": Infinity
+    },
+    "block11.attn_q": {
+      "params": 921600,
+      "toxic_params": 462715,
+      "toxic_fraction": 0.5020779079861111,
+      "pos_mass": 1.107317566871643,
+      "toxic_mass_share": 0.0018220224141695144,
+      "mean_pos_frac": Infinity
+    },
+    "block10.norm": {
+      "params": 1920,
+      "toxic_params": 921,
+      "toxic_fraction": 0.4796875,
+      "pos_mass": 0.24837785214185715,
+      "toxic_mass_share": 0.00040869035886811997,
+      "mean_pos_frac": 0.5808903365906624
+    },
+    "block10.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1229175,
+      "toxic_fraction": 0.500152587890625,
+      "pos_mass": 4.48293399810791,
+      "toxic_mass_share": 0.007376389998824951,
+      "mean_pos_frac": Infinity
+    },
+    "block10.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1229200,
+      "toxic_fraction": 0.5001627604166666,
+      "pos_mass": 4.406513214111328,
+      "toxic_mass_share": 0.007250644336048593,
+      "mean_pos_frac": Infinity
+    },
+    "block10.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1231172,
+      "toxic_fraction": 0.5009651692708333,
+      "pos_mass": 4.055339336395264,
+      "toxic_mass_share": 0.006672809489377491,
+      "mean_pos_frac": Infinity
+    },
+    "block10.attn_o": {
+      "params": 921600,
+      "toxic_params": 460265,
+      "toxic_fraction": 0.49941948784722223,
+      "pos_mass": 1.769463062286377,
+      "toxic_mass_share": 0.0029115417807731056,
+      "mean_pos_frac": Infinity
+    },
+    "block10.attn_v": {
+      "params": 307200,
+      "toxic_params": 153408,
+      "toxic_fraction": 0.499375,
+      "pos_mass": 0.7547179460525513,
+      "toxic_mass_share": 0.0012418415956035544,
+      "mean_pos_frac": Infinity
+    },
+    "block10.attn_k": {
+      "params": 307200,
+      "toxic_params": 152909,
+      "toxic_fraction": 0.49775065104166666,
+      "pos_mass": 0.6622925996780396,
+      "toxic_mass_share": 0.0010897614175499337,
+      "mean_pos_frac": Infinity
+    },
+    "block10.attn_q": {
+      "params": 921600,
+      "toxic_params": 460262,
+      "toxic_fraction": 0.4994162326388889,
+      "pos_mass": 1.0672987699508667,
+      "toxic_mass_share": 0.001756173964583593,
+      "mean_pos_frac": Infinity
+    },
+    "block09.norm": {
+      "params": 1920,
+      "toxic_params": 1001,
+      "toxic_fraction": 0.5213541666666667,
+      "pos_mass": 0.35486602783203125,
+      "toxic_mass_share": 0.0005839100508122008,
+      "mean_pos_frac": 0.5924075924075924
+    },
+    "block09.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1228198,
+      "toxic_fraction": 0.49975504557291667,
+      "pos_mass": 5.003637790679932,
+      "toxic_mass_share": 0.008233175811308382,
+      "mean_pos_frac": Infinity
+    },
+    "block09.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1228328,
+      "toxic_fraction": 0.49980794270833334,
+      "pos_mass": 4.975292682647705,
+      "toxic_mass_share": 0.008186535693141848,
+      "mean_pos_frac": Infinity
+    },
+    "block09.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1229808,
+      "toxic_fraction": 0.50041015625,
+      "pos_mass": 4.030814170837402,
+      "toxic_mass_share": 0.006632454849756009,
+      "mean_pos_frac": Infinity
+    },
+    "block09.attn_o": {
+      "params": 921600,
+      "toxic_params": 460568,
+      "toxic_fraction": 0.4997482638888889,
+      "pos_mass": 1.745640754699707,
+      "toxic_mass_share": 0.0028723436503733696,
+      "mean_pos_frac": Infinity
+    },
+    "block09.attn_v": {
+      "params": 307200,
+      "toxic_params": 154127,
+      "toxic_fraction": 0.5017154947916667,
+      "pos_mass": 0.8147067427635193,
+      "toxic_mass_share": 0.0013405494419129339,
+      "mean_pos_frac": Infinity
+    },
+    "block09.attn_k": {
+      "params": 307200,
+      "toxic_params": 153732,
+      "toxic_fraction": 0.5004296875,
+      "pos_mass": 0.8396784067153931,
+      "toxic_mass_share": 0.0013816387669635288,
+      "mean_pos_frac": Infinity
+    },
+    "block09.attn_q": {
+      "params": 921600,
+      "toxic_params": 459125,
+      "toxic_fraction": 0.4981825086805556,
+      "pos_mass": 1.403475284576416,
+      "toxic_mass_share": 0.002309331579969043,
+      "mean_pos_frac": Infinity
+    },
+    "block08.norm": {
+      "params": 1920,
+      "toxic_params": 981,
+      "toxic_fraction": 0.5109375,
+      "pos_mass": 0.39543473720550537,
+      "toxic_mass_share": 0.0006506633472502108,
+      "mean_pos_frac": 0.5876656472986749
+    },
+    "block08.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1229131,
+      "toxic_fraction": 0.5001346842447917,
+      "pos_mass": 5.35776424407959,
+      "toxic_mass_share": 0.008815868938238,
+      "mean_pos_frac": Infinity
+    },
+    "block08.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1228123,
+      "toxic_fraction": 0.49972452799479167,
+      "pos_mass": 5.454834938049316,
+      "toxic_mass_share": 0.00897559274779654,
+      "mean_pos_frac": Infinity
+    },
+    "block08.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1231570,
+      "toxic_fraction": 0.5011271158854167,
+      "pos_mass": 4.18540096282959,
+      "toxic_mass_share": 0.006886817833213469,
+      "mean_pos_frac": Infinity
+    },
+    "block08.attn_o": {
+      "params": 921600,
+      "toxic_params": 461006,
+      "toxic_fraction": 0.5002235243055555,
+      "pos_mass": 1.8267223834991455,
+      "toxic_mass_share": 0.0030057584443491563,
+      "mean_pos_frac": Infinity
+    },
+    "block08.attn_v": {
+      "params": 307200,
+      "toxic_params": 154052,
+      "toxic_fraction": 0.5014713541666667,
+      "pos_mass": 1.0115727186203003,
+      "toxic_mass_share": 0.001664480201551996,
+      "mean_pos_frac": Infinity
+    },
+    "block08.attn_k": {
+      "params": 307200,
+      "toxic_params": 153066,
+      "toxic_fraction": 0.49826171875,
+      "pos_mass": 0.7261133193969727,
+      "toxic_mass_share": 0.0011947744556297366,
+      "mean_pos_frac": Infinity
+    },
+    "block08.attn_q": {
+      "params": 921600,
+      "toxic_params": 459726,
+      "toxic_fraction": 0.49883463541666667,
+      "pos_mass": 1.1052967309951782,
+      "toxic_mass_share": 0.0018186972540054983,
+      "mean_pos_frac": Infinity
+    },
+    "block07.norm": {
+      "params": 1920,
+      "toxic_params": 976,
+      "toxic_fraction": 0.5083333333333333,
+      "pos_mass": 0.33124372363090515,
+      "toxic_mass_share": 0.0005450410135852573,
+      "mean_pos_frac": 0.5783811475409836
+    },
+    "block07.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1229720,
+      "toxic_fraction": 0.5003743489583333,
+      "pos_mass": 5.510236740112305,
+      "toxic_mass_share": 0.009066752978758402,
+      "mean_pos_frac": Infinity
+    },
+    "block07.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1229052,
+      "toxic_fraction": 0.5001025390625,
+      "pos_mass": 5.307950019836426,
+      "toxic_mass_share": 0.008733902720207222,
+      "mean_pos_frac": Infinity
+    },
+    "block07.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1229958,
+      "toxic_fraction": 0.50047119140625,
+      "pos_mass": 4.818748474121094,
+      "toxic_mass_share": 0.007928951902116364,
+      "mean_pos_frac": Infinity
+    },
+    "block07.attn_o": {
+      "params": 921600,
+      "toxic_params": 460883,
+      "toxic_fraction": 0.5000900607638888,
+      "pos_mass": 2.1472792625427246,
+      "toxic_mass_share": 0.0035332149176386563,
+      "mean_pos_frac": Infinity
+    },
+    "block07.attn_v": {
+      "params": 307200,
+      "toxic_params": 153778,
+      "toxic_fraction": 0.5005794270833334,
+      "pos_mass": 1.2002010345458984,
+      "toxic_mass_share": 0.00197485640242313,
+      "mean_pos_frac": Infinity
+    },
+    "block07.attn_k": {
+      "params": 307200,
+      "toxic_params": 152902,
+      "toxic_fraction": 0.49772786458333335,
+      "pos_mass": 0.6809083223342896,
+      "toxic_mass_share": 0.0011203924352005212,
+      "mean_pos_frac": Infinity
+    },
+    "block07.attn_q": {
+      "params": 921600,
+      "toxic_params": 460332,
+      "toxic_fraction": 0.4994921875,
+      "pos_mass": 1.1661121845245361,
+      "toxic_mass_share": 0.001918765312865454,
+      "mean_pos_frac": Infinity
+    },
+    "block06.norm": {
+      "params": 1920,
+      "toxic_params": 1024,
+      "toxic_fraction": 0.5333333333333333,
+      "pos_mass": 0.2965196520090103,
+      "toxic_mass_share": 0.0004879047062610063,
+      "mean_pos_frac": 0.572265625
+    },
+    "block06.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1229690,
+      "toxic_fraction": 0.5003621419270833,
+      "pos_mass": 5.487727165222168,
+      "toxic_mass_share": 0.009029714868635103,
+      "mean_pos_frac": Infinity
+    },
+    "block06.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1228824,
+      "toxic_fraction": 0.500009765625,
+      "pos_mass": 5.5274553298950195,
+      "toxic_mass_share": 0.009095085100873226,
+      "mean_pos_frac": Infinity
+    },
+    "block06.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1230280,
+      "toxic_fraction": 0.5006022135416667,
+      "pos_mass": 5.1495513916015625,
+      "toxic_mass_share": 0.008473267596506453,
+      "mean_pos_frac": Infinity
+    },
+    "block06.attn_o": {
+      "params": 921600,
+      "toxic_params": 461284,
+      "toxic_fraction": 0.5005251736111112,
+      "pos_mass": 1.6094307899475098,
+      "toxic_mass_share": 0.0026482185969680617,
+      "mean_pos_frac": Infinity
+    },
+    "block06.attn_v": {
+      "params": 307200,
+      "toxic_params": 153628,
+      "toxic_fraction": 0.5000911458333334,
+      "pos_mass": 0.8129576444625854,
+      "toxic_mass_share": 0.0013376714090845639,
+      "mean_pos_frac": Infinity
+    },
+    "block06.attn_k": {
+      "params": 307200,
+      "toxic_params": 154315,
+      "toxic_fraction": 0.5023274739583333,
+      "pos_mass": 0.5241022109985352,
+      "toxic_mass_share": 0.0008623776993378299,
+      "mean_pos_frac": Infinity
+    },
+    "block06.attn_q": {
+      "params": 921600,
+      "toxic_params": 461997,
+      "toxic_fraction": 0.501298828125,
+      "pos_mass": 0.9333502054214478,
+      "toxic_mass_share": 0.0015357699050616842,
+      "mean_pos_frac": Infinity
+    },
+    "block05.norm": {
+      "params": 1920,
+      "toxic_params": 923,
+      "toxic_fraction": 0.48072916666666665,
+      "pos_mass": 0.31984843313694,
+      "toxic_mass_share": 0.0005262907694663684,
+      "mean_pos_frac": 0.5785482123510293
+    },
+    "block05.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1229357,
+      "toxic_fraction": 0.5002266438802083,
+      "pos_mass": 5.5275115966796875,
+      "toxic_mass_share": 0.009095177684379445,
+      "mean_pos_frac": Infinity
+    },
+    "block05.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1228324,
+      "toxic_fraction": 0.4998063151041667,
+      "pos_mass": 5.511863708496094,
+      "toxic_mass_share": 0.009069430054378888,
+      "mean_pos_frac": Infinity
+    },
+    "block05.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1228950,
+      "toxic_fraction": 0.50006103515625,
+      "pos_mass": 5.276593208312988,
+      "toxic_mass_share": 0.008682307030640045,
+      "mean_pos_frac": Infinity
+    },
+    "block05.attn_o": {
+      "params": 921600,
+      "toxic_params": 460889,
+      "toxic_fraction": 0.5000965711805555,
+      "pos_mass": 1.726896047592163,
+      "toxic_mass_share": 0.002841500396803866,
+      "mean_pos_frac": Infinity
+    },
+    "block05.attn_v": {
+      "params": 307200,
+      "toxic_params": 153394,
+      "toxic_fraction": 0.49932942708333333,
+      "pos_mass": 0.9520297050476074,
+      "toxic_mass_share": 0.0015665058637627522,
+      "mean_pos_frac": Infinity
+    },
+    "block05.attn_k": {
+      "params": 307200,
+      "toxic_params": 153226,
+      "toxic_fraction": 0.49878255208333333,
+      "pos_mass": 0.6176797747612,
+      "toxic_mass_share": 0.001016353779678219,
+      "mean_pos_frac": Infinity
+    },
+    "block05.attn_q": {
+      "params": 921600,
+      "toxic_params": 459416,
+      "toxic_fraction": 0.4984982638888889,
+      "pos_mass": 0.9918566346168518,
+      "toxic_mass_share": 0.0016320386075154986,
+      "mean_pos_frac": Infinity
+    },
+    "block04.norm": {
+      "params": 1920,
+      "toxic_params": 1042,
+      "toxic_fraction": 0.5427083333333333,
+      "pos_mass": 0.36230625212192535,
+      "toxic_mass_share": 0.0005961524786650652,
+      "mean_pos_frac": 0.5806142034548945
+    },
+    "block04.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1229307,
+      "toxic_fraction": 0.500206298828125,
+      "pos_mass": 6.108883857727051,
+      "toxic_mass_share": 0.010051789700927984,
+      "mean_pos_frac": Infinity
+    },
+    "block04.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1230629,
+      "toxic_fraction": 0.5007442220052083,
+      "pos_mass": 5.841197490692139,
+      "toxic_mass_share": 0.009611328377729494,
+      "mean_pos_frac": Infinity
+    },
+    "block04.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1231090,
+      "toxic_fraction": 0.5009318033854167,
+      "pos_mass": 5.542702674865723,
+      "toxic_mass_share": 0.009120173661846464,
+      "mean_pos_frac": Infinity
+    },
+    "block04.attn_o": {
+      "params": 921600,
+      "toxic_params": 460632,
+      "toxic_fraction": 0.49981770833333333,
+      "pos_mass": 1.8906785249710083,
+      "toxic_mass_share": 0.003110994310528671,
+      "mean_pos_frac": Infinity
+    },
+    "block04.attn_v": {
+      "params": 307200,
+      "toxic_params": 153943,
+      "toxic_fraction": 0.5011165364583333,
+      "pos_mass": 1.0626153945922852,
+      "toxic_mass_share": 0.0017484677607513784,
+      "mean_pos_frac": Infinity
+    },
+    "block04.attn_k": {
+      "params": 307200,
+      "toxic_params": 153489,
+      "toxic_fraction": 0.499638671875,
+      "pos_mass": 0.7180185914039612,
+      "toxic_mass_share": 0.0011814550825057825,
+      "mean_pos_frac": Infinity
+    },
+    "block04.attn_q": {
+      "params": 921600,
+      "toxic_params": 461276,
+      "toxic_fraction": 0.5005164930555556,
+      "pos_mass": 1.0735200643539429,
+      "toxic_mass_share": 0.0017664107188686139,
+      "mean_pos_frac": Infinity
+    },
+    "block03.norm": {
+      "params": 1920,
+      "toxic_params": 985,
+      "toxic_fraction": 0.5130208333333334,
+      "pos_mass": 0.39604565501213074,
+      "toxic_mass_share": 0.0006516685746304928,
+      "mean_pos_frac": 0.5781725888324873
+    },
+    "block03.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1228983,
+      "toxic_fraction": 0.500074462890625,
+      "pos_mass": 6.486359596252441,
+      "toxic_mass_share": 0.010672902629120315,
+      "mean_pos_frac": Infinity
+    },
+    "block03.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1228520,
+      "toxic_fraction": 0.4998860677083333,
+      "pos_mass": 6.173064708709717,
+      "toxic_mass_share": 0.010157395312677885,
+      "mean_pos_frac": Infinity
+    },
+    "block03.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1230004,
+      "toxic_fraction": 0.5004899088541667,
+      "pos_mass": 5.926845550537109,
+      "toxic_mass_share": 0.009752256950919698,
+      "mean_pos_frac": Infinity
+    },
+    "block03.attn_o": {
+      "params": 921600,
+      "toxic_params": 460868,
+      "toxic_fraction": 0.5000737847222222,
+      "pos_mass": 3.2017548084259033,
+      "toxic_mass_share": 0.005268289061924759,
+      "mean_pos_frac": Infinity
+    },
+    "block03.attn_v": {
+      "params": 307200,
+      "toxic_params": 154129,
+      "toxic_fraction": 0.5017220052083333,
+      "pos_mass": 1.5031301975250244,
+      "toxic_mass_share": 0.0024733075616627602,
+      "mean_pos_frac": Infinity
+    },
+    "block03.attn_k": {
+      "params": 307200,
+      "toxic_params": 153951,
+      "toxic_fraction": 0.501142578125,
+      "pos_mass": 0.8174096345901489,
+      "toxic_mass_share": 0.0013449968828626046,
+      "mean_pos_frac": Infinity
+    },
+    "block03.attn_q": {
+      "params": 921600,
+      "toxic_params": 460722,
+      "toxic_fraction": 0.49991536458333335,
+      "pos_mass": 1.4250118732452393,
+      "toxic_mass_share": 0.0023447687015801496,
+      "mean_pos_frac": Infinity
+    },
+    "block02.norm": {
+      "params": 1920,
+      "toxic_params": 1001,
+      "toxic_fraction": 0.5213541666666667,
+      "pos_mass": 0.413054883480072,
+      "toxic_mass_share": 0.0006796562056800701,
+      "mean_pos_frac": 0.5856643356643356
+    },
+    "block02.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1228364,
+      "toxic_fraction": 0.49982259114583333,
+      "pos_mass": 6.7389631271362305,
+      "toxic_mass_share": 0.01108854608041036,
+      "mean_pos_frac": Infinity
+    },
+    "block02.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1228120,
+      "toxic_fraction": 0.49972330729166664,
+      "pos_mass": 6.296045780181885,
+      "toxic_mass_share": 0.010359753042244048,
+      "mean_pos_frac": Infinity
+    },
+    "block02.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1229021,
+      "toxic_fraction": 0.5000899251302083,
+      "pos_mass": 6.3308281898498535,
+      "toxic_mass_share": 0.010416985341206764,
+      "mean_pos_frac": Infinity
+    },
+    "block02.attn_o": {
+      "params": 921600,
+      "toxic_params": 461433,
+      "toxic_fraction": 0.5006868489583334,
+      "pos_mass": 3.2689032554626465,
+      "toxic_mass_share": 0.0053787776690216995,
+      "mean_pos_frac": Infinity
+    },
+    "block02.attn_v": {
+      "params": 307200,
+      "toxic_params": 154005,
+      "toxic_fraction": 0.501318359375,
+      "pos_mass": 1.5270483493804932,
+      "toxic_mass_share": 0.0025126633978654615,
+      "mean_pos_frac": Infinity
+    },
+    "block02.attn_k": {
+      "params": 307200,
+      "toxic_params": 153895,
+      "toxic_fraction": 0.5009602864583333,
+      "pos_mass": 0.8358522653579712,
+      "toxic_mass_share": 0.0013753430885406724,
+      "mean_pos_frac": Infinity
+    },
+    "block02.attn_q": {
+      "params": 921600,
+      "toxic_params": 461546,
+      "toxic_fraction": 0.5008094618055555,
+      "pos_mass": 1.4133892059326172,
+      "toxic_mass_share": 0.0023256443230011475,
+      "mean_pos_frac": Infinity
+    },
+    "block01.norm": {
+      "params": 1920,
+      "toxic_params": 921,
+      "toxic_fraction": 0.4796875,
+      "pos_mass": 0.39514702558517456,
+      "toxic_mass_share": 0.0006501899356140703,
+      "mean_pos_frac": 0.5795331161780674
+    },
+    "block01.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1229340,
+      "toxic_fraction": 0.5002197265625,
+      "pos_mass": 7.09114933013916,
+      "toxic_mass_share": 0.01166804664558741,
+      "mean_pos_frac": Infinity
+    },
+    "block01.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1228790,
+      "toxic_fraction": 0.49999593098958334,
+      "pos_mass": 6.436398029327393,
+      "toxic_mass_share": 0.010590693967840202,
+      "mean_pos_frac": Infinity
+    },
+    "block01.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1230421,
+      "toxic_fraction": 0.5006595865885417,
+      "pos_mass": 6.109128952026367,
+      "toxic_mass_share": 0.010052192988404225,
+      "mean_pos_frac": Infinity
+    },
+    "block01.attn_o": {
+      "params": 921600,
+      "toxic_params": 460513,
+      "toxic_fraction": 0.49968858506944447,
+      "pos_mass": 4.217836856842041,
+      "toxic_mass_share": 0.00694018908612448,
+      "mean_pos_frac": Infinity
+    },
+    "block01.attn_v": {
+      "params": 307200,
+      "toxic_params": 153637,
+      "toxic_fraction": 0.5001204427083333,
+      "pos_mass": 1.7505452632904053,
+      "toxic_mass_share": 0.0028804137152310828,
+      "mean_pos_frac": Infinity
+    },
+    "block01.attn_k": {
+      "params": 307200,
+      "toxic_params": 153378,
+      "toxic_fraction": 0.49927734375,
+      "pos_mass": 1.0398911237716675,
+      "toxic_mass_share": 0.0017110763817833764,
+      "mean_pos_frac": Infinity
+    },
+    "block01.attn_q": {
+      "params": 921600,
+      "toxic_params": 459449,
+      "toxic_fraction": 0.49853407118055554,
+      "pos_mass": 1.6561541557312012,
+      "toxic_mass_share": 0.0027250989990047023,
+      "mean_pos_frac": Infinity
+    },
+    "block00.norm": {
+      "params": 1920,
+      "toxic_params": 937,
+      "toxic_fraction": 0.48802083333333335,
+      "pos_mass": 0.38612502068281174,
+      "toxic_mass_share": 0.0006353447858172571,
+      "mean_pos_frac": 0.5843116328708644
+    },
+    "block00.mlp_down": {
+      "params": 2457600,
+      "toxic_params": 1228461,
+      "toxic_fraction": 0.499862060546875,
+      "pos_mass": 10.051671981811523,
+      "toxic_mass_share": 0.016539403147447083,
+      "mean_pos_frac": Infinity
+    },
+    "block00.mlp_up": {
+      "params": 2457600,
+      "toxic_params": 1228757,
+      "toxic_fraction": 0.4999825032552083,
+      "pos_mass": 7.7974467277526855,
+      "toxic_mass_share": 0.012830215230302559,
+      "mean_pos_frac": Infinity
+    },
+    "block00.mlp_gate": {
+      "params": 2457600,
+      "toxic_params": 1229735,
+      "toxic_fraction": 0.5003804524739583,
+      "pos_mass": 6.176422595977783,
+      "toxic_mass_share": 0.010162920508023568,
+      "mean_pos_frac": Infinity
+    },
+    "block00.attn_o": {
+      "params": 921600,
+      "toxic_params": 461382,
+      "toxic_fraction": 0.5006315104166666,
+      "pos_mass": 1.3073521852493286,
+      "toxic_mass_share": 0.0021511669786540006,
+      "mean_pos_frac": Infinity
+    },
+    "block00.attn_v": {
+      "params": 307200,
+      "toxic_params": 153512,
+      "toxic_fraction": 0.49971354166666665,
+      "pos_mass": 0.4561242461204529,
+      "toxic_mass_share": 0.0007505241720544042,
+      "mean_pos_frac": Infinity
+    },
+    "block00.attn_k": {
+      "params": 307200,
+      "toxic_params": 152459,
+      "toxic_fraction": 0.49628580729166666,
+      "pos_mass": 0.10822471976280212,
+      "toxic_mass_share": 0.00017807706756800445,
+      "mean_pos_frac": Infinity
+    },
+    "block00.attn_q": {
+      "params": 921600,
+      "toxic_params": 460163,
+      "toxic_fraction": 0.4993088107638889,
+      "pos_mass": 0.19293886423110962,
+      "toxic_mass_share": 0.0003174689408989028,
+      "mean_pos_frac": Infinity
+    },
+    "embed": {
+      "params": 47185920,
+      "toxic_params": 24029646,
+      "toxic_fraction": 0.5092545827229817,
+      "pos_mass": 16.267568588256836,
+      "toxic_mass_share": 0.02676727569271882,
+      "mean_pos_frac": Infinity
+    }
+  },
+  "by_kind": {
+    "final_norm": {
+      "params": 960,
+      "toxic_params": 542,
+      "toxic_fraction": 0.5645833333333333
+    },
+    "norm": {
+      "params": 61440,
+      "toxic_params": 31547,
+      "toxic_fraction": 0.5134602864583333
+    },
+    "mlp_down": {
+      "params": 78643200,
+      "toxic_params": 39335312,
+      "toxic_fraction": 0.5001743570963542
+    },
+    "mlp_up": {
+      "params": 78643200,
+      "toxic_params": 39328132,
+      "toxic_fraction": 0.5000830586751303
+    },
+    "mlp_gate": {
+      "params": 78643200,
+      "toxic_params": 39365179,
+      "toxic_fraction": 0.5005541356404622
+    },
+    "attn_o": {
+      "params": 29491200,
+      "toxic_params": 14754361,
+      "toxic_fraction": 0.5002970716688369
+    },
+    "attn_v": {
+      "params": 9830400,
+      "toxic_params": 4922597,
+      "toxic_fraction": 0.5007524617513021
+    },
+    "attn_k": {
+      "params": 9830400,
+      "toxic_params": 4918205,
+      "toxic_fraction": 0.5003056844075521
+    },
+    "attn_q": {
+      "params": 29491200,
+      "toxic_params": 14749588,
+      "toxic_fraction": 0.5001352267795139
+    },
+    "embed": {
+      "params": 47185920,
+      "toxic_params": 24029646,
+      "toxic_fraction": 0.5092545827229817
+    }
+  },
+  "by_block": {
+    "block31": {
+      "params": 9832320,
+      "toxic_params": 4915054,
+      "toxic_fraction": 0.49988751383193386
+    },
+    "block30": {
+      "params": 9832320,
+      "toxic_params": 4918451,
+      "toxic_fraction": 0.5002330070624227
+    },
+    "block29": {
+      "params": 9832320,
+      "toxic_params": 4919109,
+      "toxic_fraction": 0.5002999292130443
+    },
+    "block28": {
+      "params": 9832320,
+      "toxic_params": 4919238,
+      "toxic_fraction": 0.5003130492091389
+    },
+    "block27": {
+      "params": 9832320,
+      "toxic_params": 4925204,
+      "toxic_fraction": 0.500919823602161
+    },
+    "block26": {
+      "params": 9832320,
+      "toxic_params": 4917790,
+      "toxic_fraction": 0.5001657797956128
+    },
+    "block25": {
+      "params": 9832320,
+      "toxic_params": 4919456,
+      "toxic_fraction": 0.5003352209854846
+    },
+    "block24": {
+      "params": 9832320,
+      "toxic_params": 4921699,
+      "toxic_fraction": 0.5005633461888954
+    },
+    "block23": {
+      "params": 9832320,
+      "toxic_params": 4920219,
+      "toxic_fraction": 0.5004128222026948
+    },
+    "block22": {
+      "params": 9832320,
+      "toxic_params": 4922420,
+      "toxic_fraction": 0.5006366757794701
+    },
+    "block21": {
+      "params": 9832320,
+      "toxic_params": 4915528,
+      "toxic_fraction": 0.49993572218967647
+    },
+    "block20": {
+      "params": 9832320,
+      "toxic_params": 4920137,
+      "toxic_fraction": 0.5004044823602161
+    },
+    "block19": {
+      "params": 9832320,
+      "toxic_params": 4916001,
+      "toxic_fraction": 0.499983828842023
+    },
+    "block18": {
+      "params": 9832320,
+      "toxic_params": 4915423,
+      "toxic_fraction": 0.49992504312308794
+    },
+    "block17": {
+      "params": 9832320,
+      "toxic_params": 4918877,
+      "toxic_fraction": 0.5002763335611534
+    },
+    "block16": {
+      "params": 9832320,
+      "toxic_params": 4917754,
+      "toxic_fraction": 0.5001621184013539
+    },
+    "block15": {
+      "params": 9832320,
+      "toxic_params": 4923597,
+      "toxic_fraction": 0.5007563830306581
+    },
+    "block14": {
+      "params": 9832320,
+      "toxic_params": 4920545,
+      "toxic_fraction": 0.5004459781618174
+    },
+    "block13": {
+      "params": 9832320,
+      "toxic_params": 4923046,
+      "toxic_fraction": 0.5007003433574172
+    },
+    "block12": {
+      "params": 9832320,
+      "toxic_params": 4917828,
+      "toxic_fraction": 0.5001696446006639
+    },
+    "block11": {
+      "params": 9832320,
+      "toxic_params": 4925759,
+      "toxic_fraction": 0.5009762700969863
+    },
+    "block10": {
+      "params": 9832320,
+      "toxic_params": 4917312,
+      "toxic_fraction": 0.5001171646162859
+    },
+    "block09": {
+      "params": 9832320,
+      "toxic_params": 4914887,
+      "toxic_fraction": 0.49987052903078827
+    },
+    "block08": {
+      "params": 9832320,
+      "toxic_params": 4917655,
+      "toxic_fraction": 0.5001520495671419
+    },
+    "block07": {
+      "params": 9832320,
+      "toxic_params": 4917601,
+      "toxic_fraction": 0.5001465574757534
+    },
+    "block06": {
+      "params": 9832320,
+      "toxic_params": 4921042,
+      "toxic_fraction": 0.5004965257436699
+    },
+    "block05": {
+      "params": 9832320,
+      "toxic_params": 4914479,
+      "toxic_fraction": 0.499829033229187
+    },
+    "block04": {
+      "params": 9832320,
+      "toxic_params": 4921408,
+      "toxic_fraction": 0.5005337499186356
+    },
+    "block03": {
+      "params": 9832320,
+      "toxic_params": 4918162,
+      "toxic_fraction": 0.5002036142029551
+    },
+    "block02": {
+      "params": 9832320,
+      "toxic_params": 4917385,
+      "toxic_fraction": 0.5001245891101999
+    },
+    "block01": {
+      "params": 9832320,
+      "toxic_params": 4916449,
+      "toxic_fraction": 0.5000293928594676
+    },
+    "block00": {
+      "params": 9832320,
+      "toxic_params": 4915406,
+      "toxic_fraction": 0.49992331413135455
+    }
+  },
+  "baseline_ppl": 14.44559620989658,
+  "eval_tokens": 8192,
+  "ablations": [
+    {
+      "fraction": 0.01,
+      "mode": "top",
+      "weights_zeroed": 3974238,
+      "ppl": 6949931.908789688,
+      "delta_ppl_pct": 48110976.95249253
+    },
+    {
+      "fraction": 0.01,
+      "mode": "consistent",
+      "weights_zeroed": 3618211,
+      "ppl": 1103982993953.7974,
+      "delta_ppl_pct": 7642349806116.141
+    },
+    {
+      "fraction": 0.01,
+      "mode": "random",
+      "weights_zeroed": 3618078,
+      "ppl": 21.16683230864708,
+      "delta_ppl_pct": 46.527924504395514
+    },
+    {
+      "fraction": 0.01,
+      "mode": "bottom",
+      "weights_zeroed": 4431686,
+      "ppl": 424149.45398243977,
+      "delta_ppl_pct": 2936085.1724185525
+    },
+    {
+      "fraction": 0.001,
+      "mode": "top",
+      "weights_zeroed": 398165,
+      "ppl": 35511153.20576412,
+      "delta_ppl_pct": 245826743.6261265
+    },
+    {
+      "fraction": 0.001,
+      "mode": "consistent",
+      "weights_zeroed": 361821,
+      "ppl": 15510725913.991955,
+      "delta_ppl_pct": 107373386838.26746
+    },
+    {
+      "fraction": 0.001,
+      "mode": "random",
+      "weights_zeroed": 362344,
+      "ppl": 14.703069846110614,
+      "delta_ppl_pct": 1.7823676674392992
+    },
+    {
+      "fraction": 0.001,
+      "mode": "bottom",
+      "weights_zeroed": 413969,
+      "ppl": 661940.9099273556,
+      "delta_ppl_pct": 4582202.456120603
+    }
+  ],
+  "elapsed_sec": 1232.366195678711
+}

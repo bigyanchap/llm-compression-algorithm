@@ -1,0 +1,37 @@
+{
+  "model": "models/SmolLM2-360M-Instruct",
+  "seed": 0,
+  "fraction": 0.001,
+  "readjustment": {
+    "optimizer": "Adafactor",
+    "lr": 0.001,
+    "steps": 48,
+    "chunk_len": 256,
+    "grad_clip": 1.0
+  },
+  "baseline_ppl": 14.44559620989658,
+  "eval_tokens": 8192,
+  "arms": {
+    "finetune_only": {
+      "ft_loss_first": 2.844897747039795,
+      "ft_loss_last": 1.9102704524993896,
+      "ppl_after_readjustment": 10.990458148083126,
+      "delta_ppl_pct": -23.918279395393608
+    },
+    "consistent": {
+      "ppl_after_removal": 15510725913.991955,
+      "ft_loss_first": 23.177759170532227,
+      "ft_loss_last": 2.3713953495025635,
+      "ppl_after_readjustment": 22.44990476187072,
+      "delta_ppl_pct": 55.41002555844972
+    },
+    "random": {
+      "ppl_after_removal": 14.703069846110614,
+      "ft_loss_first": 2.8733317852020264,
+      "ft_loss_last": 1.922493577003479,
+      "ppl_after_readjustment": 10.922470240818788,
+      "delta_ppl_pct": -24.388927378879128
+    }
+  },
+  "elapsed_sec": 2427.08486866951
+}

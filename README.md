@@ -12,6 +12,12 @@ Based on the deep-research report *Algorithmic Framework for Iterative Neural
 Path Collapse and Aggregation via Multi-Agent Optimization* (see
 `/tmp/gemini_report.txt` on the author's machine).
 
+**Exact experiment log: [EXPERIMENTS.md](EXPERIMENTS.md).** Every experiment
+in this repository is recorded there with its measured numbers and a plain
+verdict: it really worked, it worked only a percentage, or it failed, and
+why. Read that file for the honest scoreboard across both ideas under test
+(path collapse and toxic weights).
+
 ## Honest scope statement
 
 This is a **research prototype, not the full system from the report**:
@@ -36,19 +42,27 @@ This is a **research prototype, not the full system from the report**:
 ## Layout
 
 ```
+EXPERIMENTS.md        exact experiment log: numbers, verdicts, and why
 src/
   graph.py            module-level graph walk; GPT-2 path enumeration
   collapse_exact.py   exact affine folding (refuses nonlinear paths)
   collapse_approx.py  least-squares fit + REPAIR-style variance calibration
+  block_delta.py      residual block-delta distillation (Variation 1)
+  toxicity.py         toxic-weight scoring, masks, ablation, readjustment aids
   verify.py           max-diff checks, perplexity
   orchestrator.py     greedy commit/rollback loop
 experiments/
   synthetic_exact.py  tiny linear-chain net: proves lossless exact folding
   llm_collapse.py     LLM on CPU (default SmolLM2-360M-Instruct): exact phase
                       + approximate MLP collapse; writes results_llm.json
-  results_llm.json    machine-readable results (written by llm_collapse.py)
+  block_delta_collapse.py  Variation 1: distill adjacent block pairs
+  toxic_weights.py    toxic Experiment 1: existence count + removal ablation
+  toxic_readjust.py   toxic Experiment 2: removal + readjustment, 3 arms
+  results_*.json      machine-readable results written by the experiments
 tests/
   test_exact_fold.py  unit tests (fold math, refusal, calibration)
+  test_block_delta.py unit tests (block-delta distillation)
+  test_toxic.py       unit tests (toxicity scoring, masks, planted toxicity)
 data/
   wiki.valid.tokens   WikiText-2 validation text (ppl eval + calibration)
 ```
@@ -225,6 +239,41 @@ pairs distill cleanly, late pairs drown in outliers, and one early pair
 outlier-robust distillation (Huber/clipping), distilling into a
 *slightly larger* student (e.g. wider MLP, still cheaper than two
 blocks), and per-pair adaptive τ.
+
+## Toxic weights (second idea, 2026-12-10)
+
+Some weights may push toward the wrong answer, with extra hidden layers
+making up for their error. Remove such a weight, readjust the parameters
+connected to it, and the answer should converge quicker. A weight is scored
+toxic when the first-order estimate of the loss change from zeroing it is
+negative (gradient x weight positive), and sign-consistent toxic when that
+holds in at least 3/4 of calibration batches. Full method, numbers, and
+reasoning are in [EXPERIMENTS.md](EXPERIMENTS.md); the short version:
+
+- **Experiment TW-1 (existence + removal ablation): failed.** The raw toxic
+  fraction was 50.1450 percent, a coin flip: a trained model sits near an
+  optimum, so the sign of gradient x weight is mostly noise, evenly spread
+  over every block with no depth trend. The sign-consistent fraction was
+  4.9599 percent, which is real signal. But removing the flagged weights
+  inverted the prediction: random 0.1 percent removal cost +1.782 percent
+  perplexity, while removing the sign-consistent 0.1 percent destroyed the
+  model (perplexity about 1.55e10). The score ranks importance, not harm:
+  both extremes of the ranking are load-bearing, and the first-order
+  estimate ignores the curvature term that dominates when large weights are
+  zeroed together.
+- **Experiment TW-2 (removal + readjustment): failed.** The original idea
+  always included readjusting connected parameters after removal, which
+  TW-1 did not test. Three arms with equal readjustment budget (48 steps):
+  fine-tune only ended at perplexity 10.9905, random removal plus
+  readjustment at 10.9225, sign-consistent removal plus readjustment at
+  22.4499, against a 14.4456 baseline. Readjustment repaired a destroyed
+  model from perplexity about 1.55e10 to 22.4499, but it could not close
+  the gap: the flagged weights are load-bearing, and 48 steps cannot
+  regrow their circuits, while random removal is free once you fine-tune.
+  By the verdict rule fixed before running, the hypothesis fails in this
+  form. The deeper claim remains untested until a score finds genuinely
+  toxic weights, which needs a second-order correction, off-optimum data,
+  or training-time tracking.
 
 ## Future work
 
